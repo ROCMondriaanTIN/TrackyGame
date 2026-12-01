@@ -1,0 +1,6 @@
+# TrackyGame 🎮
+
+Persoonlijk gamer-dashboard met je stats, agents en matchgeschiedenis.
+
+## Snel starten
+

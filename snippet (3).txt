@@ -1,0 +1,14 @@
+
+Open `http://localhost:5000` in je browser.
+
+## Structuur
+
+- `app.py` – Flask-backend
+- `templates/index.html` – Dashboard (HTML/CSS/JS)
+- `requirements.txt` – Dependencies
+
+## Volgende stappen
+
+- [ ] Riot API toevoegen (echte Valorant-stats)
+- [ ] Meerdere games ondersteunen
+- [ ] Deployen (Render / Railway)
